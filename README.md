@@ -19,6 +19,7 @@ Build a task management dashboard that displays tasks from provided mock data wi
    - Render all tasks in a clean, readable list/card layout
    - Show: title, status, priority, assignee, due date
 
+conditionally render on the value of a filter string; buttons onclikc change the value of teh filter string
 2. **Filter by Status**
    - Filter buttons/tabs: All | Todo | In Progress | Done
    - Active filter should be visually indicated
